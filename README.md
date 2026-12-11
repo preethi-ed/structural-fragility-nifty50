@@ -45,4 +45,4 @@ python make_thesis_figures.py
 
 Raw price data isn't included; `run_data_pipeline.py` downloads it.
 
-Author: Preethi S Ratheesh
+Author: Preethi S R
