@@ -1,0 +1,4 @@
+measure,auc,ci_low,ci_high
+NCI,0.785,0.618,0.881
+India VIX (z),0.756,0.584,0.864
+Average correlation,0.768,0.593,0.87

@@ -1,0 +1,8 @@
+period,date_hit@1,date_hit@3,date_rr,text_hit@1,text_hit@3,text_rr,hybrid_hit@1,hybrid_hit@3,hybrid_rr,prior_hit@1,prior_hit@3,prior_rr
+X04 Demonetisation and US election,1,1,1.0,0,1,0.5,1,1,1.0,1,1,1.0
+X05 IL&FS / NBFC crisis,1,1,1.0,0,0,0.1,1,1,1.0,1,1,1.0
+X06 Budget 2019 surcharge on high incomes,1,1,1.0,0,0,0.029,1,1,1.0,1,1,1.0
+X07 COVID crash,1,1,1.0,0,0,0.091,1,1,1.0,1,1,1.0
+X09 Russia–Ukraine,1,1,1.0,0,0,0.067,1,1,1.0,1,1,1.0
+X10 Rate shock (RBI off-cycle hike),1,1,1.0,0,0,0.033,1,1,1.0,1,1,1.0
+X11 FII outflows / China rotation,1,1,1.0,0,0,0.032,1,1,1.0,1,1,1.0

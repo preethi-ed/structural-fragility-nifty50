@@ -1,0 +1,51 @@
+ticker,company,industry,first_date,last_date,n_obs,coverage_full_period_pct,coverage_since_listing_pct
+JIOFIN.NS,Jio Financial Services Ltd.,Financial Services,2023-08-21,2026-10-30,789,27.01129750085587,100.0
+ETERNAL.NS,Eternal Ltd.,Consumer Services,2021-07-23,2026-10-30,1304,44.64224580623074,100.0
+MAXHEALTH.NS,Max Healthcare Institute Ltd.,Healthcare,2020-08-21,2026-10-30,1533,52.48202670318384,100.0
+HDFCLIFE.NS,HDFC Life Insurance Company Ltd.,Financial Services,2017-11-17,2026-10-30,2211,75.69325573433755,100.0
+SBILIFE.NS,SBI Life Insurance Company Ltd.,Financial Services,2017-10-03,2026-10-30,2243,76.78877096884628,100.0
+BSE.NS,BSE Ltd.,Financial Services,2017-02-03,2026-10-30,2406,82.36905169462513,100.0
+INDIGO.NS,InterGlobe Aviation Ltd.,Services,2015-11-10,2026-10-30,2709,92.74221157137967,100.0
+AXISBANK.NS,Axis Bank Ltd.,Financial Services,2015-01-01,2026-10-30,2921,100.0,100.0
+BAJFINANCE.NS,Bajaj Finance Ltd.,Financial Services,2015-01-01,2026-10-30,2921,100.0,100.0
+BAJAJFINSV.NS,Bajaj Finserv Ltd.,Financial Services,2015-01-01,2026-10-30,2921,100.0,100.0
+BHARTIARTL.NS,Bharti Airtel Ltd.,Telecommunication,2015-01-01,2026-10-30,2921,100.0,100.0
+BEL.NS,Bharat Electronics Ltd.,Capital Goods,2015-01-01,2026-10-30,2921,100.0,100.0
+CIPLA.NS,Cipla Ltd.,Healthcare,2015-01-01,2026-10-30,2921,100.0,100.0
+BAJAJ-AUTO.NS,Bajaj Auto Ltd.,Automobile and Auto Components,2015-01-01,2026-10-30,2921,100.0,100.0
+ADANIENT.NS,Adani Enterprises Ltd.,Metals & Mining,2015-01-01,2026-10-30,2921,100.0,100.0
+ADANIPORTS.NS,Adani Ports and Special Economic Zone Ltd.,Services,2015-01-01,2026-10-30,2921,100.0,100.0
+EICHERMOT.NS,Eicher Motors Ltd.,Automobile and Auto Components,2015-01-01,2026-10-30,2921,100.0,100.0
+DRREDDY.NS,Dr. Reddy's Laboratories Ltd.,Healthcare,2015-01-01,2026-10-30,2921,100.0,100.0
+COALINDIA.NS,Coal India Ltd.,Oil Gas & Consumable Fuels,2015-01-01,2026-10-30,2921,100.0,100.0
+HCLTECH.NS,HCL Technologies Ltd.,Information Technology,2015-01-01,2026-10-30,2921,100.0,100.0
+HDFCBANK.NS,HDFC Bank Ltd.,Financial Services,2015-01-01,2026-10-30,2921,100.0,100.0
+HINDALCO.NS,Hindalco Industries Ltd.,Metals & Mining,2015-01-01,2026-10-30,2921,100.0,100.0
+HINDUNILVR.NS,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2015-01-01,2026-10-30,2921,100.0,100.0
+GRASIM.NS,Grasim Industries Ltd.,Construction Materials,2015-01-01,2026-10-30,2921,100.0,100.0
+ICICIBANK.NS,ICICI Bank Ltd.,Financial Services,2015-01-01,2026-10-30,2921,100.0,100.0
+INFY.NS,Infosys Ltd.,Information Technology,2015-01-01,2026-10-30,2921,100.0,100.0
+ITC.NS,ITC Ltd.,Fast Moving Consumer Goods,2015-01-01,2026-10-30,2921,100.0,100.0
+JSWSTEEL.NS,JSW Steel Ltd.,Metals & Mining,2015-01-01,2026-10-30,2921,100.0,100.0
+KOTAKBANK.NS,Kotak Mahindra Bank Ltd.,Financial Services,2015-01-01,2026-10-30,2921,100.0,100.0
+LT.NS,Larsen & Toubro Ltd.,Construction,2015-01-01,2026-10-30,2921,100.0,100.0
+APOLLOHOSP.NS,Apollo Hospitals Enterprise Ltd.,Healthcare,2015-01-01,2026-10-30,2921,100.0,100.0
+ASIANPAINT.NS,Asian Paints Ltd.,Consumer Durables,2015-01-01,2026-10-30,2921,100.0,100.0
+MARUTI.NS,Maruti Suzuki India Ltd.,Automobile and Auto Components,2015-01-01,2026-10-30,2921,100.0,100.0
+M&M.NS,Mahindra & Mahindra Ltd.,Automobile and Auto Components,2015-01-01,2026-10-30,2921,100.0,100.0
+NTPC.NS,NTPC Ltd.,Power,2015-01-01,2026-10-30,2921,100.0,100.0
+NESTLEIND.NS,Nestle India Ltd.,Fast Moving Consumer Goods,2015-01-01,2026-10-30,2921,100.0,100.0
+ONGC.NS,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,2015-01-01,2026-10-30,2921,100.0,100.0
+POWERGRID.NS,Power Grid Corporation of India Ltd.,Power,2015-01-01,2026-10-30,2921,100.0,100.0
+RELIANCE.NS,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,2015-01-01,2026-10-30,2921,100.0,100.0
+SBIN.NS,State Bank of India,Financial Services,2015-01-01,2026-10-30,2921,100.0,100.0
+SHRIRAMFIN.NS,Shriram Finance Ltd.,Financial Services,2015-01-01,2026-10-30,2921,100.0,100.0
+SUNPHARMA.NS,Sun Pharmaceutical Industries Ltd.,Healthcare,2015-01-01,2026-10-30,2921,100.0,100.0
+TATACONSUM.NS,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,2015-01-01,2026-10-30,2921,100.0,100.0
+TATASTEEL.NS,Tata Steel Ltd.,Metals & Mining,2015-01-01,2026-10-30,2921,100.0,100.0
+TCS.NS,Tata Consultancy Services Ltd.,Information Technology,2015-01-01,2026-10-30,2921,100.0,100.0
+TECHM.NS,Tech Mahindra Ltd.,Information Technology,2015-01-01,2026-10-30,2921,100.0,100.0
+TITAN.NS,Titan Company Ltd.,Consumer Durables,2015-01-01,2026-10-30,2921,100.0,100.0
+TMPV.NS,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,2015-01-01,2026-10-30,2921,100.0,100.0
+TRENT.NS,Trent Ltd.,Consumer Services,2015-01-01,2026-10-30,2921,100.0,100.0
+ULTRACEMCO.NS,UltraTech Cement Ltd.,Construction Materials,2015-01-01,2026-10-30,2921,100.0,100.0

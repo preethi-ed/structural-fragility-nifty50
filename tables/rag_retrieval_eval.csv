@@ -1,0 +1,7 @@
+period,date_hit@1,date_hit@3,date_rr,text_hit@1,text_hit@3,text_rr,hybrid_hit@1,hybrid_hit@3,hybrid_rr,prior_hit@1,prior_hit@3,prior_rr
+Demonetisation,0,1,0.5,0,1,0.333,0,1,0.5,0,1,0.5
+IL&FS,1,1,1.0,0,0,0.1,1,1,1.0,1,1,1.0
+COVID,1,1,1.0,0,0,0.091,1,1,1.0,1,1,1.0
+Rate shock / Ukraine,1,1,1.0,0,0,0.067,1,1,1.0,1,1,1.0
+Hindenburg,1,1,1.0,0,0,0.037,1,1,1.0,1,1,1.0
+Election result,1,1,1.0,0,0,0.2,1,1,1.0,1,1,1.0

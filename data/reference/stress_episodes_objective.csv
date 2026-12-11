@@ -1,0 +1,13 @@
+episode_id,peak_date,trough_date,end_date,max_drawdown,nci_available,cause_event_ids,label
+X01,2015-03-03,2015-05-07,2015-05-12,-0.088,False,,
+X02,2015-08-06,2015-09-07,2015-09-15,-0.113,False,,
+X03,2015-12-31,2016-01-21,2016-02-25,-0.084,False,,
+X04,2016-10-24,2016-11-21,2016-11-24,-0.09,True,E07;E08,Demonetisation and US election
+X05,2018-09-07,2018-10-11,2018-10-30,-0.111,True,E12,IL&FS / NBFC crisis
+X06,2019-07-04,2019-07-30,2019-08-07,-0.072,True,D04,Budget 2019 surcharge on high incomes
+X07,2020-02-12,2020-03-23,2020-05-26,-0.357,True,E17;E18;E19,COVID crash
+X08,2020-08-28,2020-09-24,2020-09-24,-0.072,True,,
+X09,2022-01-17,2022-03-07,2022-03-09,-0.099,True,E26,Russia–Ukraine
+X10,2022-04-04,2022-05-12,2022-06-22,-0.098,True,E28,Rate shock (RBI off-cycle hike)
+X11,2024-09-27,2024-10-25,2024-10-25,-0.076,True,E37,FII outflows / China rotation
+X12,2026-02-11,2026-03-23,2026-04-06,-0.124,True,,

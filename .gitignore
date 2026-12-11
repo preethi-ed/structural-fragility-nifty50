@@ -1,0 +1,12 @@
+thesis_env/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+data/raw/
+data/processed/
+data/graph_data/
+notebooks/data/
+outputs/
+*.zip

@@ -1,0 +1,12 @@
+index,auc
+All five (NCI),0.784
+Without z_lambda_share,0.782
+Without z_absorption,0.777
+Without z_avg_corr,0.785
+Without z_between_sector,0.785
+Without z_mst_length,0.784
+z_lambda_share alone,0.786
+z_absorption alone,0.776
+z_avg_corr alone,0.78
+z_between_sector alone,0.779
+z_mst_length alone,0.22
